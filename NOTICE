@@ -20,6 +20,11 @@ copyright holders and is mirrored here solely to serve a non-commercial fan
 project. Rights holders may open an issue or contact the maintainer to request
 removal, and such requests will be honoured.
 
+The card faces in assets/revised/deckF/, assets/revised/deckG/, and assets/revised/deckH/
+are the exception within assets/revised/: they were generated for this project with an
+image model in the style of the revised edition's cards and use its card frame. They do
+not reproduce the printed artwork of those decks.
+
 Artwork under assets/website-bg/ is original work created for this project.
 
 The Carlito font under assets/fonts/ is Copyright 2013 The Carlito Project
